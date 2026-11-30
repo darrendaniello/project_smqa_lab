@@ -1,0 +1,21 @@
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Database
+*.sqlite
+*.sqlite3
+*.db
+
+# Environment variables
+.env
+.env.*
+
+# Testing
+coverage/
+
+# Logs
+*.log

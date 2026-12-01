@@ -70,5 +70,9 @@
     ],
     "coverageDirectory": "../coverage",
     "testEnvironment": "node"
+  },
+  "allowScripts": {
+    "sqlite3@6.0.1": true,
+    "unrs-resolver@1.12.2": true
   }
 }

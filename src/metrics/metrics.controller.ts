@@ -5,7 +5,7 @@ import * as client from '@prometheus-io/client';
 export class MetricsController implements OnModuleInit {
 
   async onModuleInit() {
-    client.collectDefaultMetrics({ prefix: 'nestjs_' });
+    client.collectDefaultMetrics({ prefix: 'prometheus' });
   }
 
   @Get()
